@@ -37,5 +37,7 @@ Data is stored in `newsman.db` (SQLite): feeds, settings, articles, runs, summar
 
 ## QUICK NOTE
 NewsMan is a dependency for a bigger & upcoming project
+
 It is still being improved with more functionalities
+
 Any contributions are Welcome
