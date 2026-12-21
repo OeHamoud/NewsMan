@@ -2,6 +2,7 @@
 
 A simple CLI app that fetches cybersecurity news from RSS feeds and summarises today's articles using DeepSeek.
 
+
 ## Setup
 
 ```bash
@@ -32,3 +33,9 @@ DEEPSEEK_API_KEY=your_key_here
 ## Database
 
 Data is stored in `newsman.db` (SQLite): feeds, settings, articles, runs, summaries and logs.
+
+
+## QUICK NOTE
+NewsMan is a dependency for a bigger & upcoming project
+It is still being improved with more functionalities
+Any contributions are Welcome
